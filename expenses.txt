@@ -1,0 +1,32 @@
+[
+    {
+        "date": "24-12-2026",
+        "category": "milk",
+        "description": "for tea",
+        "amount": 50.0
+    },
+    {
+        "date": "24-12-2026",
+        "category": "shopping",
+        "description": "festival",
+        "amount": 20000.0
+    },
+    {
+        "date": "25-12-2026",
+        "category": "grocesary",
+        "description": "festival",
+        "amount": 12000.0
+    },
+    {
+        "date": "24-12-2026",
+        "category": "pants",
+        "description": "shoppping",
+        "amount": 5000.0
+    },
+    {
+        "date": "24-12-2026",
+        "category": "petrol",
+        "description": "bike",
+        "amount": 1000.0
+    }
+]
